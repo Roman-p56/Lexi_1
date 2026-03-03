@@ -1,0 +1,7 @@
+{
+  "name": "AI English Teacher",
+  "description": "An interactive AI-powered English language teacher with live voice conversation, real-time error correction, and adaptive level difficulty.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
